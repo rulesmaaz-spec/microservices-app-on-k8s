@@ -25,6 +25,7 @@ metadata:
   namespace: microservices
 data:
   DB_HOST: "postgres"
-  DB_NAME: "tasks"
+  DB_NAME: "shortner"
   DB_USER: "postgres"
   REDIS_HOST: "redis"
+  BASE_URL: "http://localhost:8080"
